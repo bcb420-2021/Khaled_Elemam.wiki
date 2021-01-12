@@ -1,7 +1,7 @@
 
 Welcome to my journal!
 
-## Entry 1: Account set up
+### Entry 1: Account set up
 
 - I set up by course github account and joined the course organization.
 - I installed Docker on my desktop.
