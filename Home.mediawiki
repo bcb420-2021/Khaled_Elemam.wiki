@@ -1,9 +1,13 @@
 Welcome to the Khaled_Elemam wiki!
 I will have my journal entries here.
 
+Entry 1: Account set up
+
+- I set up by course github account and joined the course organization.
 <!-- BEGIN entry for      entry-->
 == ==
 ;Objective
+
 
 <div class="time-estimate">
 Time estimated:   min ; taken  min; date started: 2020-12-  date completed: 2020-12-
