@@ -15,6 +15,7 @@ docker run -e PASSWORD=changeit --rm \
 
 ### Entry 2: Assignment one
 Objective: To find an expression dataset, clean, normalize, map identifiers and interpret result.
+
 Time estimate: 10 hrs, Time taken: , Date started: 17-2-2021
 
 - I chose a data set related to COVID-19 because it is relevant and interesting.
