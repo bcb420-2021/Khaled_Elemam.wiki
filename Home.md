@@ -18,8 +18,8 @@ Objective: To find an expression dataset, clean, normalize, map identifiers and 
 
 Time estimate: 10 hrs, Time taken: , Date started: 17-2-2021
 
-- I chose a data set related to COVID-19 because it is relevant and interesting.
-- I read the paper associated with the data set to understand the experiment.
+- I chose a data set related to COVID-19 because it is relevant and interesting. https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE151879
+- I read the paper associated with the data set to understand the experiment. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7685325/pdf/nihpp-rs94634v1.pdf
 - I encountered a problem downloading Geo datasets using "getSQLiteFile()" so I used "system("wget http://starbuck1.s3.amazonaws.com/sradb/GEOmetadb.sqlite.gz")" instead and that took a long time to download.
 - I found no duplicates in my dataset although there are 57916 rows. Something is weird.
 
