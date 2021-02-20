@@ -12,3 +12,13 @@ docker run -e PASSWORD=changeit --rm \
   risserlin/bcb420-base-image:winter2021
 ```
 
+
+### Entry 2: Assignment one
+Objective: To find an expression dataset, clean, normalize, map identifiers and interpret result.
+Time estimate: 10 hrs, Time taken: , Date started: 17-2-2021
+
+- I chose a data set related to COVID-19 because it is relevant and interesting.
+- I read the paper associated with the data set to understand the experiment.
+- I encountered a problem downloading Geo datasets using "getSQLiteFile()" so I used "system("wget http://starbuck1.s3.amazonaws.com/sradb/GEOmetadb.sqlite.gz")" instead and that took a long time to download.
+- I found no duplicates in my dataset although there are 57916 rows. Something is weird.
+
