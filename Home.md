@@ -22,4 +22,8 @@ Time estimate: 10 hrs, Time taken: , Date started: 17-2-2021
 - I read the paper associated with the data set to understand the experiment. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7685325/pdf/nihpp-rs94634v1.pdf
 - I encountered a problem downloading Geo datasets using "getSQLiteFile()" so I used "system("wget http://starbuck1.s3.amazonaws.com/sradb/GEOmetadb.sqlite.gz")" instead and that took a long time to download.
 - I found no duplicates in my dataset although there are 57916 rows. Something is weird.
+- Filtered by cpms then found no duplicates so maybe they were filtered out in the process.
+- My dataset had no gene names so I mapped ids to hgnc symbols.
+- Merging the id conversion data frame with the filtered data frame took forever so I changed them to data.table then merged again. Much faster.
+- After mapping, I found 253 missing ids. Not sure what to do. Asked prof and waiting for a response.
 
