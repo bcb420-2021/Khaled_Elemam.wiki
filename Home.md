@@ -26,4 +26,6 @@ Time estimate: 10 hrs, Time taken: , Date started: 17-2-2021
 - My dataset had no gene names so I mapped ids to hgnc symbols.
 - Merging the id conversion data frame with the filtered data frame took forever so I changed them to data.table then merged again. Much faster.
 - After mapping, I found 253 missing ids. Not sure what to do. Asked prof and waiting for a response.
-
+- I chose to normalize by distribution using TMM because the total number of reads is different among samples.
+- The box plots and density graphs of before and after normalization look very similar but the normalized one is slightly better.
+- Cleaning the notebook and organizing the workflow
