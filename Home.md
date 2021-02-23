@@ -30,4 +30,5 @@ Time estimate: 10 hrs, Time taken: 18 , Date started: 17-2-2021, Date ended: 23-
 - The box plots and density graphs of before and after normalization look very similar but the normalized one is slightly better.
 - Cleaning the notebook and organizing the workflow
 - Final submission: https://github.com/bcb420-2021/Khaled_Elemam/blob/main/A1.html
-- Next Step: Differential expression analysis
+- Docker command works successfully outputting the HTML file
+- Next Step: Differential expression analysis 
