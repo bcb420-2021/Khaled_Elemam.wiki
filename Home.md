@@ -14,9 +14,9 @@ docker run -e PASSWORD=changeit --rm \
 
 
 ### Entry 2: Assignment one
-Objective: To find an expression dataset, clean, normalize, map identifiers and interpret result.
+Objective: To find an expression dataset, clean, normalize, map identifiers and interpret the result.
 
-Time estimate: 10 hrs, Time taken: , Date started: 17-2-2021
+Time estimate: 10 hrs, Time taken: 18 , Date started: 17-2-2021, Date ended: 23-2-2021
 
 - I chose a data set related to COVID-19 because it is relevant and interesting. https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE151879
 - I read the paper associated with the data set to understand the experiment. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7685325/pdf/nihpp-rs94634v1.pdf
@@ -29,3 +29,5 @@ Time estimate: 10 hrs, Time taken: , Date started: 17-2-2021
 - I chose normalization by distribution using TMM because it adjusts for both library size and library composition.
 - The box plots and density graphs of before and after normalization look very similar but the normalized one is slightly better.
 - Cleaning the notebook and organizing the workflow
+- Final submission: https://github.com/bcb420-2021/Khaled_Elemam/blob/main/A1.html
+- Next Step: Differential expression analysis
