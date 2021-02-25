@@ -32,3 +32,10 @@ Time estimate: 10 hrs, Time taken: 18 , Date started: 17-2-2021, Date ended: 23-
 - Final submission: https://github.com/bcb420-2021/Khaled_Elemam/blob/main/A1.html
 - Docker command works successfully outputting the HTML file
 - Next Step: Differential expression analysis 
+
+### Entry 3: Lecture 6 homework
+- I struggled to find a gene annotation resource that has an annotation data set for multiple genes other than GO.
+- I found this resource online but after downloading some files I do not understand what is presented in them. http://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/
+- I found an annotation dataset for the human tumor protein p53 on NCBI. https://www.ncbi.nlm.nih.gov/gene?Db=gene&Cmd=DetailsSearch&Term=7157
+- I downloaded the dataset and to provides useful information for gene location, protein length etc.
+- I do not know where to find datasets. I spent quite some time on google but my searches did not lead me somewhere useful.
