@@ -3,7 +3,7 @@ Welcome to my journal!
 
 ### Entry 1: Account set up
 
-- I set up by course github account and joined the course organization.
+- I set up by course GitHub account and joined the course organization.
 - I installed Docker on my desktop.
 - I created a new image and container from the BCB420 Dockerfile using the command 
 ```
@@ -16,7 +16,7 @@ docker run -e PASSWORD=changeit --rm \
 ### Entry 2: Assignment one
 Objective: To find an expression dataset, clean, normalize, map identifiers and interpret the result.
 
-Time estimate: 10 hrs, Time taken: 18 , Date started: 17-2-2021, Date ended: 23-2-2021
+Time estimate: 10 hrs, Time taken: 18 hrs, Date started: 17-2-2021, Date ended: 23-2-2021
 
 - I chose a data set related to COVID-19 because it is relevant and interesting. https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE151879
 - I read the paper associated with the data set to understand the experiment. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7685325/pdf/nihpp-rs94634v1.pdf
@@ -34,8 +34,26 @@ Time estimate: 10 hrs, Time taken: 18 , Date started: 17-2-2021, Date ended: 23-
 - Next Step: Differential expression analysis 
 
 ### Entry 3: Lecture 6 homework
+Edit(7-3-2021): Date: 24-2-2021. Took me over an hour.
 - I struggled to find a gene annotation resource that has an annotation data set for multiple genes other than GO.
 - I found this resource online but after downloading some files I do not understand what is presented in them. http://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/
 - I found an annotation dataset for the human tumor protein p53 on NCBI. https://www.ncbi.nlm.nih.gov/gene?Db=gene&Cmd=DetailsSearch&Term=7157
 - I downloaded the dataset and to provides useful information for gene location, protein length etc.
 - I do not know where to find datasets. I spent quite some time on google but my searches did not lead me somewhere useful.
+- Edit: after watching lecture 7 I saw that a large number of databases exist. I am surprised I could not find any using google search for annotation datasets/databases.
+### Entry 4: Lecture 7 homework
+Objective: To get familiar with g:profiler.
+
+Time estimate: 30 min, Time taken:  , Date started: 7-3-2021, Date ended: 7-3-2021
+
+-What is the top term returned in each data source?
+
+-How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
+
+-How many genes from our query are found in the above genesets?
+
+-Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+
+-Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+
+-Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler
