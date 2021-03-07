@@ -36,24 +36,25 @@ Time estimate: 10 hrs, Time taken: 18 hrs, Date started: 17-2-2021, Date ended: 
 ### Entry 3: Lecture 6 homework
 Edit(7-3-2021): Date: 24-2-2021. Took me over an hour.
 - I struggled to find a gene annotation resource that has an annotation data set for multiple genes other than GO.
-- I found this resource online but after downloading some files I do not understand what is presented in them. http://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/
+- I found this resource online form the UCSC genome annotation database but after downloading some files I do not understand what is presented in them. http://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/
 - I found an annotation dataset for the human tumor protein p53 on NCBI. https://www.ncbi.nlm.nih.gov/gene?Db=gene&Cmd=DetailsSearch&Term=7157
 - I downloaded the dataset and to provides useful information for gene location, protein length etc.
 - I do not know where to find datasets. I spent quite some time on google but my searches did not lead me somewhere useful.
-- Edit: after watching lecture 7 I saw that a large number of databases exist. I am surprised I could not find any using google search for annotation datasets/databases.
+- Edit: after watching lecture 7 I saw that a large number of databases exist. I am surprised I could not find any using google search for annotation datasets/databases. I think I did not quite understand what is mean by an annotation dataset. Examples: TCGA, KEGG, PDB.
 ### Entry 4: Lecture 7 homework
 Objective: To get familiar with g:profiler.
 
-Time estimate: 30 min, Time taken:  , Date started: 7-3-2021, Date ended: 7-3-2021
-
+Time estimate: 30 min, Time taken: 45m min , Date started: 7-3-2021, Date ended: 7-3-2021
+- I ran the query using the provided gene list and the parameters.
 1.  What is the top term returned in each data source?
-- 
+- G0: immune system process GO:0002376, Reactome: Immune system REAC:R-HSA-168256, WikiPathways: Allograft Rejection WP:WP2328
 2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
-- 
+- Looking at the T column, GO: 2657 genes. Reactome: 2116 genes,  WikiPathways: 89 genes.
 3.  How many genes from our query are found in the above genesets?
-- 
+- Looking at the T intersection Q column, GO: 288 genes. Reactome: 222 genes,  WikiPathways: 33 genes.
 4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
--
+- The top term for Go and Reactome changed but for WikiPathways it stayed the same.
 5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
--
+- 4 subtypes from this paper https://clincancerres.aacrjournals.org/content/clincanres/24/20/5037.full.pdf . There are quite a few terms associated with proliferation in the GO table so my best guess is: proliferative subtype.
 6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler
+- Filter using 5-200 genes does not show any terms associated with TFEC. Going back to the original filter I found the term positive regulation of biological process GO:0048518 on the first page of the results. I also found some more terms when I skimmed through the rest of the pages in the GO table.
