@@ -67,3 +67,6 @@ Time estimate: 8 hrs, Time taken:  hrs, Date started: 21-3-2021, Date ended: -3-
 
 - I got the normalized data by running the code from A1.
 - I realized by normalized data is missing the mapped identifiers, I have to fix that before I continue
+- Now, I calculate the dispersion before doing the differential expression analysis.
+- BCV plot looks fine
+-I have a problem with "Cairo" package when I load ComplexHeatMap, I had to download XQuartz for it work
