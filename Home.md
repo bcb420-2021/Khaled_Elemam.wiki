@@ -1,4 +1,3 @@
-1. 
 Welcome to my journal!
 
 ### Entry 1: Account set up
@@ -13,7 +12,7 @@ docker run -e PASSWORD=changeit --rm \
 ```
 
 
-### Entry 2: Assignment one
+### Entry 2: Assignment 1
 Objective: To find an expression dataset, clean, normalize, map identifiers and interpret the result.
 
 Time estimate: 10 hrs, Time taken: 18 hrs, Date started: 17-2-2021, Date ended: 23-2-2021
@@ -45,6 +44,7 @@ Edit(7-3-2021): Date: 24-2-2021. Took me over an hour.
 Objective: To get familiar with g:profiler.
 
 Time estimate: 30 min, Time taken: 45m min , Date started: 7-3-2021, Date ended: 7-3-2021
+
 - I ran the query using the provided gene list and the parameters.
 1.  What is the top term returned in each data source?
 - G0: immune system process GO:0002376, Reactome: Immune system REAC:R-HSA-168256, WikiPathways: Allograft Rejection WP:WP2328
@@ -58,3 +58,12 @@ Time estimate: 30 min, Time taken: 45m min , Date started: 7-3-2021, Date ended:
 - 4 subtypes from this paper https://clincancerres.aacrjournals.org/content/clincanres/24/20/5037.full.pdf . There are quite a few terms associated with proliferation in the GO table so my best guess is: proliferative subtype.
 6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler
 - Filter using 5-200 genes does not show any terms associated with TFEC. Going back to the original filter I found the term positive regulation of biological process GO:0048518 on the first page of the results. I also found some more terms when I skimmed through the rest of the pages in the GO table.
+
+### Entry 4: Assignment 2
+Objective: 
+To take the normalized expression data that was created in Assignment #1 and rank the genes according to differential expression. Then perform thresholded over-representation analysis to highlight dominant themes in the top set of genes.
+
+Time estimate: 8 hrs, Time taken:  hrs, Date started: 21-3-2021, Date ended: -3-2021
+
+- I got the normalized data by running the code from A1.
+- I realized by normalized data is missing the mapped identifiers, I have to fix that before I continue
