@@ -71,3 +71,5 @@ Time estimate: 8 hrs, Time taken:  hrs, Date started: 21-3-2021, Date ended: -3-
 - BCV plot looks fine
 -I have a problem with "Cairo" package when I load ComplexHeatMap, I had to download XQuartz for it work
 - To make an MA plot, it took me awhile to figure out. EdgeR documentation helped me
+- Wokrflow for DE analysis so far: normalized data -> dispersion -> calculate differential expression (I used edgeR with QuasiLikeklihood model)-> correct p-values for multiple hypothesis testing (here using Benjamni - hochberg in edgeR) -> MA/Volcano plot to visualize DE genes -> heatmap for tophits.
+- After some googling, volcano plots show the statistically significant changes in expression while MA only show changes without considering p values.
