@@ -70,3 +70,4 @@ Time estimate: 8 hrs, Time taken:  hrs, Date started: 21-3-2021, Date ended: -3-
 - Now, I calculate the dispersion before doing the differential expression analysis.
 - BCV plot looks fine
 -I have a problem with "Cairo" package when I load ComplexHeatMap, I had to download XQuartz for it work
+- To make an MA plot, it took me awhile to figure out. EdgeR documentation helped me
