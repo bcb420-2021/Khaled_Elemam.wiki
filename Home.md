@@ -79,10 +79,10 @@ Time estimate: 8 hrs, Time taken: 18 hrs, Date started: 21-3-2021, Date ended: 2
 - After running g:Profiler with upregulated, downregulated and all genes, I got interesting results.
 - I took screenshots of all the results from g:Profiler and put it in the report
 - I cleaned and organized all the code and answered the required questions.
-- Final submission: https://github.com/bcb420-2021/Khaled_Elemam/blob/main/A1.html
+- Final submission: https://github.com/bcb420-2021/Khaled_Elemam/blob/main/A2.html
 - Docker command works successfully outputting the HTML file
 ```
 docker run --rm -it -v "/Users/khaledelemam/Documents/BCB420":/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A2.Rmd',output_file='/home/rstudio/projects/A2.html')" > processing_output_filename
 
 ```
-- Next Step: Differential expression analysis 
+- Next Step: Network analysis
