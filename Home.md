@@ -63,13 +63,26 @@ Time estimate: 30 min, Time taken: 45m min , Date started: 7-3-2021, Date ended:
 Objective: 
 To take the normalized expression data that was created in Assignment #1 and rank the genes according to differential expression. Then perform thresholded over-representation analysis to highlight dominant themes in the top set of genes.
 
-Time estimate: 8 hrs, Time taken:  hrs, Date started: 21-3-2021, Date ended: -3-2021
+Time estimate: 8 hrs, Time taken: 18 hrs, Date started: 21-3-2021, Date ended: 22-3-2021
 
 - I got the normalized data by running the code from A1.
 - I realized by normalized data is missing the mapped identifiers, I have to fix that before I continue
 - Now, I calculate the dispersion before doing the differential expression analysis.
 - BCV plot looks fine
--I have a problem with "Cairo" package when I load ComplexHeatMap, I had to download XQuartz for it work
-- To make an MA plot, it took me awhile to figure out. EdgeR documentation helped me
-- Wokrflow for DE analysis so far: normalized data -> dispersion -> calculate differential expression (I used edgeR with QuasiLikeklihood model)-> correct p-values for multiple hypothesis testing (here using Benjamni - hochberg in edgeR) -> MA/Volcano plot to visualize DE genes -> heatmap for tophits.
+-I have a problem with the "Cairo" package when I load ComplexHeatMap, I had to download XQuartz for it work.
+- To make an MA plot, it took me a while to figure out. EdgeR documentation helped me.
 - After some googling, volcano plots show the statistically significant changes in expression while MA only show changes without considering p values.
+- Wokrflow for DE analysis so far: normalized data -> dispersion -> calculate differential expression (I used edgeR with QuasiLikeklihood model)-> correct p-values for multiple hypothesis testing (here using Benjamni - hochberg in edgeR) -> MA/Volcano plot to visualize DE genes -> heatmap for tophits.
+- I created threshold genes lists: all genes ranked, upregulated, downregulated.
+- I tried g:Profiler with my upregulated genes "all results" checked but it gave me a JSON parse error because my input is too large. As per the error's suggestion, I chose "no evidence code".
+- I also got Ensemble ID's with different GO annotations, I chose the ones with most GO annotations.
+- After running g:Profiler with upregulated, downregulated and all genes, I got interesting results.
+- I took screenshots of all the results from g:Profiler and put it in the report
+- I cleaned and organized all the code and answered the required questions.
+- Final submission: https://github.com/bcb420-2021/Khaled_Elemam/blob/main/A1.html
+- Docker command works successfully outputting the HTML file
+```
+docker run --rm -it -v "/Users/khaledelemam/Documents/BCB420":/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A2.Rmd',output_file='/home/rstudio/projects/A2.html')" > processing_output_filename
+
+```
+- Next Step: Differential expression analysis 
