@@ -94,18 +94,55 @@ Time estimate: 1 hr, Time taken:  , Date started: 3-4-2021, Date ended: -3-2021
 
 - Following this tutorial https://baderlab.github.io/Cytoscape_workflows/EnrichmentMapPipeline/Protocol2_createEM.html
 - Download the GSEA desktop app.
-- Download genesets using this command from lecture 
+- I downloaded the genesets using this command below from the lecture.
 ```
+#install required R and bioconductor packages
+tryCatch(expr = { library("RCurl")}, 
+         error = function(e) {  install.packages("RCurl")}, 
+         finally = library("RCurl"))
+
+
 gmt_url <- "http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/"
 
-files <- getURL(gmt_url)
-tc <- textConnection(files)
-contents <- readlines(tc)
+filenames <- getURL(gmt_url)
+tc <- textConnection(filenames)
+contents <- readLines(tc)
 close(tc)
 
-rx <- gregexpr("(?<=<a href=\")(.*.GOBP_AllPathways_no_GO_iea.*.)(.*.GOBP_AllPathways_no_GO_iea.*.)(.gmt)(?=\">)", contents, perl = TRUE)
+rx <- gregexpr("(?<=<a href=\")(.*.GOBP_AllPathways_no_GO_iea.*.)(.gmt)(?=\">)", contents, perl = TRUE)
 gmt_file <- unlist(regmatches(contents, rx))
-dest_gmt_file <- file.path(data_dir, gmt_file)
+#dest_gmt_file <- file.path(data_dir,gmt_file)
 
-download.file(paste(gmt_url, gmt_file, sep = ""), destfile=dest_gmt_file)
+download.file(paste(gmt_url, gmt_file, sep = ""), "gmt_file")
 ```
+- I downloaded the mesenchymal vs immuno rank file from github and saved it as .rnk (important for GSEA to work)
+- I did not quite follow how to use R for GSEA from the tutorial in step 1 so I used the java app instead
+- I found this paper helpful https://www.biorxiv.org/content/10.1101/232835v1.full
+- Load gmt file and rank file
+- Parameters: permutations:1000, max size: 200, min size: 15, no collapse
+
+1.Explain the reasons for using each of the above parameters.
+- Dropping max size to 200 because very large pathways don't offer much insight into the genes.
+
+2.
+
+Top Geneset for Mesenchymal subtype: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+
+P-value: 0
+ES: 0.8635254
+NES: 2.5541646
+FDR: 0
+Number of genes in leading-edge: 82
+Top gene: FBN1
+
+Top Geneset for Immunoreactive subtype: HALLMARK_INTERFERON_ALPHA_RESPONSE
+
+P-value: 0
+ES: -0.85694104
+NES: -2.9509125
+FDR: 0
+Number of genes in leading-edge: 58
+Top gene: SAMD9
+
+
+
