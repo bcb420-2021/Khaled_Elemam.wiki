@@ -59,7 +59,7 @@ Time estimate: 30 min, Time taken: 45m min , Date started: 7-3-2021, Date ended:
 6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler
 - Filter using 5-200 genes does not show any terms associated with TFEC. Going back to the original filter I found the term positive regulation of biological process GO:0048518 on the first page of the results. I also found some more terms when I skimmed through the rest of the pages in the GO table.
 
-### Entry 4: Assignment 2
+### Entry 5: Assignment 2
 Objective: 
 To take the normalized expression data that was created in Assignment #1 and rank the genes according to differential expression. Then perform thresholded over-representation analysis to highlight dominant themes in the top set of genes.
 
@@ -86,3 +86,26 @@ docker run --rm -it -v "/Users/khaledelemam/Documents/BCB420":/home/rstudio/proj
 
 ```
 - Next Step: Network analysis
+
+### Entry 6: Lecture 10 homework
+Objective: To practice using GSEA.
+
+Time estimate: 1 hr, Time taken:  , Date started: 3-4-2021, Date ended: -3-2021
+
+- Following this tutorial https://baderlab.github.io/Cytoscape_workflows/EnrichmentMapPipeline/Protocol2_createEM.html
+- Download the GSEA desktop app.
+- Download genesets using this command from lecture 
+```
+gmt_url <- "http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/"
+
+files <- getURL(gmt_url)
+tc <- textConnection(files)
+contents <- readlines(tc)
+close(tc)
+
+rx <- gregexpr("(?<=<a href=\")(.*.GOBP_AllPathways_no_GO_iea.*.)(.*.GOBP_AllPathways_no_GO_iea.*.)(.gmt)(?=\">)", contents, perl = TRUE)
+gmt_file <- unlist(regmatches(contents, rx))
+dest_gmt_file <- file.path(data_dir, gmt_file)
+
+download.file(paste(gmt_url, gmt_file, sep = ""), destfile=dest_gmt_file)
+```
