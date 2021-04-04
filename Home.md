@@ -90,7 +90,7 @@ docker run --rm -it -v "/Users/khaledelemam/Documents/BCB420":/home/rstudio/proj
 ### Entry 6: Lecture 10 homework
 Objective: To practice using GSEA.
 
-Time estimate: 1 hr, Time taken:  , Date started: 3-4-2021, Date ended: -3-2021
+Time estimate: 1 hr, Time taken: 2.5 , Date started: 3-4-2021, Date ended: 4-4-2021
 
 - Following this tutorial https://baderlab.github.io/Cytoscape_workflows/EnrichmentMapPipeline/Protocol2_createEM.html
 - Download the GSEA desktop app.
@@ -121,28 +121,30 @@ download.file(paste(gmt_url, gmt_file, sep = ""), "gmt_file")
 - Load gmt file and rank file
 - Parameters: permutations:1000, max size: 200, min size: 15, no collapse
 
-1.Explain the reasons for using each of the above parameters.
+1. Explain the reasons for using each of the above parameters.
 - Dropping max size to 200 because very large pathways don't offer much insight into the genes.
 
 2.
 
 Top Geneset for Mesenchymal subtype: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
 
-P-value: 0
-ES: 0.8635254
-NES: 2.5541646
-FDR: 0
-Number of genes in leading-edge: 82
-Top gene: FBN1
+- P-value: 0
+- ES: 0.8635254
+- NES: 2.5541646
+- FDR: 0
+- Number of genes in leading-edge: 82
+- Top gene: FBN1
 
 Top Geneset for Immunoreactive subtype: HALLMARK_INTERFERON_ALPHA_RESPONSE
 
-P-value: 0
-ES: -0.85694104
-NES: -2.9509125
-FDR: 0
-Number of genes in leading-edge: 58
-Top gene: SAMD9
+- P-value: 0
+- ES: -0.85694104
+- NES: -2.9509125
+- FDR: 0
+- Number of genes in leading-edge: 58
+- Top gene: SAMD9
 
+### Entry 7: Assignment 3
+Objective: 
 
 
