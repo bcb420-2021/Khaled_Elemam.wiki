@@ -1,6 +1,6 @@
 Welcome to my journal!
 
-== Entry 1: Account set up ==
+==Entry 1: Account set up==
 
 - I set up by course GitHub account and joined the course organization.
 - I installed Docker on my desktop.
@@ -12,7 +12,7 @@ docker run -e PASSWORD=changeit --rm \
 ```
 
 
-== Entry 2: Assignment 1 ==
+==Entry 2: Assignment 1==
 Objective: To find an expression dataset, clean, normalize, map identifiers and interpret the result.
 
 Time estimate: 10 hrs, Time taken: 18 hrs, Date started: 17-2-2021, Date ended: 23-2-2021
