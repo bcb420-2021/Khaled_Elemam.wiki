@@ -1,6 +1,6 @@
 Welcome to my journal!
 
-### Entry 1: Account set up
+== Entry 1: Account set up ==
 
 - I set up by course GitHub account and joined the course organization.
 - I installed Docker on my desktop.
@@ -12,7 +12,7 @@ docker run -e PASSWORD=changeit --rm \
 ```
 
 
-### Entry 2: Assignment 1
+== Entry 2: Assignment 1 ==
 Objective: To find an expression dataset, clean, normalize, map identifiers and interpret the result.
 
 Time estimate: 10 hrs, Time taken: 18 hrs, Date started: 17-2-2021, Date ended: 23-2-2021
@@ -32,7 +32,7 @@ Time estimate: 10 hrs, Time taken: 18 hrs, Date started: 17-2-2021, Date ended: 
 - Docker command works successfully outputting the HTML file
 - Next Step: Differential expression analysis 
 
-### Entry 3: Lecture 6 homework
+== Entry 3: Lecture 6 homework ==
 Edit(7-3-2021): Date: 24-2-2021. Took me over an hour.
 - I struggled to find a gene annotation resource that has an annotation data set for multiple genes other than GO.
 - I found this resource online form the UCSC genome annotation database but after downloading some files I do not understand what is presented in them. http://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/
