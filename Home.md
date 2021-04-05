@@ -1,6 +1,8 @@
 Welcome to my journal!
 
-==Entry 1: Account set up==
+[TOC]
+
+### Entry 1: Account set up
 
 - I set up by course GitHub account and joined the course organization.
 - I installed Docker on my desktop.
