@@ -1,8 +1,6 @@
 Welcome to my journal!
 
-[TOC]
-
-### Entry 1: Account set up
+## Entry 1: Account set up
 
 - I set up by course GitHub account and joined the course organization.
 - I installed Docker on my desktop.
@@ -14,7 +12,7 @@ docker run -e PASSWORD=changeit --rm \
 ```
 
 
-==Entry 2: Assignment 1==
+## Entry 2: Assignment 1
 Objective: To find an expression dataset, clean, normalize, map identifiers and interpret the result.
 
 Time estimate: 10 hrs, Time taken: 18 hrs, Date started: 17-2-2021, Date ended: 23-2-2021
@@ -34,7 +32,7 @@ Time estimate: 10 hrs, Time taken: 18 hrs, Date started: 17-2-2021, Date ended: 
 - Docker command works successfully outputting the HTML file
 - Next Step: Differential expression analysis 
 
-==Entry 3: Lecture 6 homework==
+## Entry 3: Lecture 6 homework
 Edit(7-3-2021): Date: 24-2-2021. Took me over an hour.
 - I struggled to find a gene annotation resource that has an annotation data set for multiple genes other than GO.
 - I found this resource online form the UCSC genome annotation database but after downloading some files I do not understand what is presented in them. http://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/
@@ -42,7 +40,8 @@ Edit(7-3-2021): Date: 24-2-2021. Took me over an hour.
 - I downloaded the dataset and to provides useful information for gene location, protein length etc.
 - I do not know where to find datasets. I spent quite some time on google but my searches did not lead me somewhere useful.
 - Edit: after watching lecture 7 I saw that a large number of databases exist. I am surprised I could not find any using google search for annotation datasets/databases. I think I did not quite understand what is mean by an annotation dataset. Examples: TCGA, KEGG, PDB.
-### Entry 4: Lecture 7 homework
+
+## Entry 4: Lecture 7 homework
 Objective: To get familiar with g:profiler.
 
 Time estimate: 30 min, Time taken: 45m min , Date started: 7-3-2021, Date ended: 7-3-2021
@@ -61,7 +60,7 @@ Time estimate: 30 min, Time taken: 45m min , Date started: 7-3-2021, Date ended:
 6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler
 - Filter using 5-200 genes does not show any terms associated with TFEC. Going back to the original filter I found the term positive regulation of biological process GO:0048518 on the first page of the results. I also found some more terms when I skimmed through the rest of the pages in the GO table.
 
-### Entry 5: Assignment 2
+## Entry 5: Assignment 2
 Objective: 
 To take the normalized expression data that was created in Assignment #1 and rank the genes according to differential expression. Then perform thresholded over-representation analysis to highlight dominant themes in the top set of genes.
 
@@ -89,7 +88,7 @@ docker run --rm -it -v "/Users/khaledelemam/Documents/BCB420":/home/rstudio/proj
 ```
 - Next Step: Network analysis
 
-### Entry 6: Lecture 10 homework
+## Entry 6: Lecture 10 homework
 Objective: To practice using GSEA.
 
 Time estimate: 1 hr, Time taken: 2.5 , Date started: 3-4-2021, Date ended: 4-4-2021
@@ -146,7 +145,10 @@ Top Geneset for Immunoreactive subtype: HALLMARK_INTERFERON_ALPHA_RESPONSE
 - Number of genes in leading-edge: 58
 - Top gene: SAMD9
 
-### Entry 7: Assignment 3
+## Entry 7: Assignment 3
 Objective: 
+To take the ranked data that was created in Assignment #2 and perform non-thresholded pathway analysis. Then summarize and visualize the results using Cytoscape and the Enrichment map pipeline.
 
+Time estimate: 10 hr, Time taken:  , Date started: 5-4-2021, Date ended: -4-2021
 
+-
