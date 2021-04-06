@@ -151,4 +151,9 @@ To take the ranked data that was created in Assignment #2 and perform non-thresh
 
 Time estimate: 10 hr, Time taken:  , Date started: 5-4-2021, Date ended: -4-2021
 
+- First step is to perform a non-threshold analysis using GSEA. This should be similar to the last homework assignment.
+- I get "Bad rnk file format exception - expected 2 fields but got: 1" when I upload. my rnk file in GSEA, I suspect it is because I have "blank" gene names in my file. I will filter them out and try again.
+- Filtering fixed the error. Now run GSEA with baderlab geneset obtained from hw assignment and my rank file.
+- GSEA ran successfully and the results support my A2 results.
+- Finished interpretation of results. Now onto Cytoscape.
 -
