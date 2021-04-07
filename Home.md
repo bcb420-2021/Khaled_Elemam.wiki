@@ -165,4 +165,5 @@ Time estimate: 10 hrs, Time taken: 16 hrs , Date started: 5-4-2021, Date ended: 
 - This tutorial was helpful https://cytoscape.org/cytoscape-tutorials/protocols/wikipathways-app/#/2
 - Organizing notebook.
 - Docker command runs successfully.
+- It took me a while to understand Cytoscape and use it but it was very fun!
 - Course done!
