@@ -160,8 +160,8 @@ Time estimate: 10 hrs, Time taken: 16 hrs , Date started: 5-4-2021, Date ended: 
 - Tried different FDR q value cutoffs. 0.05 seems the best.
 - Define major biological themes using the Autoannotate app.
 - Select top pathways and create a subnetwork for better visualization.
-- Every time I click show legend the app crashes.
-- Finished cytoscape section. Now onto post-analysis
+- Every time I click show legend the app crashes.(fixed by minimizing view)
+- Finished Cytoscape section. Now onto post-analysis
 - This tutorial was helpful https://cytoscape.org/cytoscape-tutorials/protocols/wikipathways-app/#/2
 - Organizing notebook.
 - Docker command runs successfully.
