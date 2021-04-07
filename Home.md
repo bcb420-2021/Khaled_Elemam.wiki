@@ -149,11 +149,20 @@ Top Geneset for Immunoreactive subtype: HALLMARK_INTERFERON_ALPHA_RESPONSE
 Objective: 
 To take the ranked data that was created in Assignment #2 and perform non-thresholded pathway analysis. Then summarize and visualize the results using Cytoscape and the Enrichment map pipeline.
 
-Time estimate: 10 hr, Time taken:  , Date started: 5-4-2021, Date ended: -4-2021
+Time estimate: 10 hrs, Time taken: 16 hrs , Date started: 5-4-2021, Date ended: 6-4-2021
 
 - First step is to perform a non-threshold analysis using GSEA. This should be similar to the last homework assignment.
 - I get "Bad rnk file format exception - expected 2 fields but got: 1" when I upload. my rnk file in GSEA, I suspect it is because I have "blank" gene names in my file. I will filter them out and try again.
-- Filtering fixed the error. Now run GSEA with baderlab geneset obtained from hw assignment and my rank file.
+- Filtering fixed the error. Now run GSEA with Bader lab geneset obtained from hw assignment and my rank file.
 - GSEA ran successfully and the results support my A2 results.
 - Finished interpretation of results. Now onto Cytoscape.
--
+- Following instructions in this paper to generate an enrichment map. https://www.nature.com/articles/s41596-018-0103-9
+- Tried different FDR q value cutoffs. 0.05 seems the best.
+- Define major biological themes using the Autoannotate app.
+- Select top pathways and create a subnetwork for better visualization.
+- Every time I click show legend the app crashes.
+- Finished cytoscape section. Now onto post-analysis
+- This tutorial was helpful https://cytoscape.org/cytoscape-tutorials/protocols/wikipathways-app/#/2
+- Organizing notebook.
+- Docker command runs successfully.
+- Course done!
